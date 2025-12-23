@@ -1,0 +1,4 @@
+com\forenlf_stack\Main.class
+com\forenlf_stack\kaptcha\config\KaptchaProperties.class
+META-INF\spring-configuration-metadata.json
+com\forenlf_stack\kaptcha\config\KaptchaAutoConfiguration.class
